@@ -1,4 +1,3 @@
-# Render Module
 
-Features:
+# Features
  * Different Rendering API's that include Vulkan and OpenGL.
